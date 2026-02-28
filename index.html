@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cortisol Strip Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🧪 Cortisol Test Strip Analyzer</h1>
+    <p>AI-based Colorimetric Calibration (Prototype)</p>
+  </header>
+
+  <main class="card">
+    <input type="file" id="imageInput" accept="image/*">
+    <canvas id="canvas"></canvas>
+    <button onclick="analyze()">Analyze Strip</button>
+    <div id="result" class="result">Upload an image to start analysis</div>
+  </main>
+
+  <footer>
+    <p>Educational Prototype • Not for medical diagnosis</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
